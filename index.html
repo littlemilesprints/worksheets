@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Name Tracing Worksheet Generator — LittleMilesPrints</title>
+<meta name="description" content="Type your child's name and print a free dotted name tracing worksheet. No sign-up, no cost. Pick a letter style and size, print on US Letter, and practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika&family=Comic+Neue:wght@400;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">LittleMiles<span>Prints</span></a>
+  <nav>
+    <a href="index.html">Worksheet Generator</a>
+    <a href="printables.html">Free Printables</a>
+    <a href="about.html">About</a>
+    <a href="https://littlemilesprints.etsy.com" target="_blank" rel="noopener">Etsy Shop</a>
+  </nav>
+</header>
+<main>
+  <h1>Free Name Tracing Worksheet Generator</h1>
+  <p class="lede">Type your child's name, pick a style, and print a dotted tracing sheet made just for them.</p>
+  <p class="badges">Free forever &nbsp;·&nbsp; No sign-up &nbsp;·&nbsp; Prints on US Letter</p>
+
+  <section class="tool-card">
+    <div class="controls no-print">
+      <div class="field">
+        <label for="nameInput">Child's name</label>
+        <input type="text" id="nameInput" value="Bruce" maxlength="16" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label for="styleSelect">Letter style</label>
+        <select id="styleSelect">
+          <option value="comicneue" selected>Early Writer (single-story a)</option>
+          <option value="andika">Book Style</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sizeSelect">Letter size</label>
+        <select id="sizeSelect">
+          <option value="big" selected>Big</option>
+          <option value="medium">Medium</option>
+          <option value="small">Small</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="rowsSelect">Tracing rows</label>
+        <select id="rowsSelect">
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4" selected>4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+        </select>
+      </div>
+      <div class="field check">
+        <input type="checkbox" id="guidesCheck" checked>
+        <label for="guidesCheck">Guide lines</label>
+      </div>
+      <button class="btn" id="printBtn" type="button">Print worksheet</button>
+    </div>
+    <div class="sheet-wrap">
+      <svg class="sheet" id="sheet" viewBox="0 0 816 1056" role="img" aria-label="Name tracing worksheet preview"></svg>
+    </div>
+    <p class="hint no-print">Tip: in the print dialog, set margins to “None” and turn off headers/footers for a clean sheet.</p>
+  </section>
+
+  <section class="promo no-print">
+    <h2>Want a whole pack of activities?</h2>
+    <p>The free generator makes one sheet. Our busy packs give you 37–40 pages of travel and quiet-time activities — tracing, coloring, matching, counting — all screen-free, all printable at home.</p>
+    <a class="btn" href="https://littlemilesprints.etsy.com" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;">See the packs on Etsy</a>
+  </section>
+
+  <!-- Watch section: swap the channel card for an embedded video once Little Miles
+       Learning publishes its first video (from Dec 19, 2026). -->
+  <section class="promo no-print">
+    <h2>Trace along with Bruce on YouTube</h2>
+    <p>Our channel, Little Miles Learning, pairs videos with printable sheets like this one — watch, print, and practice together.</p>
+    <a class="btn" href="https://www.youtube.com/@LittleMilesLearning" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;">Visit the channel</a>
+  </section>
+</main>
+<footer>
+  Made by <a href="https://littlemilesprints.etsy.com" target="_blank" rel="noopener">LittleMilesPrints</a> ·
+  <a href="https://www.youtube.com/@LittleMilesLearning" target="_blank" rel="noopener">Little Miles Learning on YouTube</a> ·
+  Free for home and classroom use
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
