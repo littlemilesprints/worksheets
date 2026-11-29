@@ -1,0 +1,13 @@
+# LittleMilesPrints — Free Worksheet Generator
+
+LittleMilesPrints makes screen-free printable activity packs for toddlers and preschoolers (sold on Etsy) and offers a free name tracing worksheet generator.
+
+## Free tool
+- Name Tracing Worksheet Generator (https://littlemilesprints.github.io/worksheets/): type a child's name, choose Early Writer (single-storey letters) or Book Style, pick a size and row count, and print a tracing worksheet with guide lines and blank practice rows. Free, no sign-up.
+- Free printables (https://littlemilesprints.github.io/worksheets/printables.html)
+- About (https://littlemilesprints.github.io/worksheets/about.html)
+
+## Shop and channels
+- Etsy shop: https://littlemilesprints.etsy.com — Road Trip Busy Pack, Airplane Busy Pack, Preschool Skills Bundle (screen-free travel and quiet-time printables for ages 2-5).
+- YouTube (toddler learning videos): https://www.youtube.com/@LittleMilesLearning
+- Pinterest: https://www.pinterest.com/littlemilesprints/
