@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Miles Learning — YouTube</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var web = "https://www.youtube.com/@LittleMilesLearning?sub_confirmation=1";
+  var ua = navigator.userAgent || "";
+  var start = Date.now();
+  function fallback() {
+    // If the app opened, this page is backgrounded and timers stall;
+    // only fall back to the web channel when we are clearly still here.
+    if (Date.now() - start < 2500 && !document.hidden) {
+      window.location.replace(web);
+    }
+  }
+  if (/Android/i.test(ua)) {
+    window.location.replace(
+      "intent://www.youtube.com/@LittleMilesLearning?sub_confirmation=1" +
+      "#Intent;scheme=https;package=com.google.android.youtube;" +
+      "S.browser_fallback_url=" + encodeURIComponent(web) + ";end"
+    );
+    setTimeout(fallback, 700);
+  } else if (/iPhone|iPad|iPod/i.test(ua)) {
+    window.location.replace("vnd.youtube://youtube.com/@LittleMilesLearning?sub_confirmation=1");
+    setTimeout(fallback, 700);
+  } else {
+    window.location.replace(web);
+  }
+})();
+</script>
+<meta http-equiv="refresh" content="3;url=https://www.youtube.com/@LittleMilesLearning?sub_confirmation=1">
+</head>
+<body style="margin:0;background:#fff">
+<p style="font-family:system-ui,-apple-system,sans-serif;text-align:center;margin-top:42vh;color:#555;font-size:15px">
+  Opening YouTube…<br>
+  <a href="https://www.youtube.com/@LittleMilesLearning?sub_confirmation=1" style="color:#065fd4">Tap here if it doesn't open</a>
+</p>
+</body>
+</html>
